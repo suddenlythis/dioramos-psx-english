@@ -1,0 +1,13 @@
+Dioramos (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+92ed0387732250f58752fbed5198e7b3ac58a2f2  Dioramos-EN-v1.0.zip
+
+Files inside the zip
+1b13e28adb73c81d1f0044b27a9f78353ac693cc  Dioramos-EN-v1.0.xdelta
+
+Your original files
+9e9f0eb54cf38d2c0e9749f43d1ac1c3ba14eaf0  Dioramos (Japan).bin
+
+After patching
+f75468c575359a6187b56e26a4ddc7a34a6db6e8  Dioramos (English).bin
